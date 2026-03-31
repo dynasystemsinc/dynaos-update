@@ -1,0 +1,5 @@
+Package: dyna-core
+Version: 1.0.1
+Architecture: amd64
+Maintainer: DynaSystems Inc
+Description: DynaOS Core
